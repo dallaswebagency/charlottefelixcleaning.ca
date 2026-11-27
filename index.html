@@ -85,7 +85,7 @@ h2 em,h1 em{font-style:italic;font-weight:400;color:var(--gold)}
 .hx-chk i svg{width:11px;height:11px}
 .hx-vis{position:relative;padding:34px 34px 34px 0}
 .hx-img{position:relative;height:100%;min-height:520px;border-radius:24px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
-.hx-img img{width:100%;height:100%;object-fit:cover;object-position:center 78%}
+.hx-img img{width:100%;height:100%;object-fit:cover;object-position:center 55%}
 .hx-img:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,17,31,0) 55%,rgba(8,17,31,.55))}
 .hx-mil{position:absolute;left:-46px;bottom:70px;background:var(--paper);color:var(--ink);border-radius:18px;padding:16px 20px;display:flex;align-items:center;gap:14px;box-shadow:var(--sh);z-index:2;max-width:270px}
 .hx-mil b{font-family:var(--serif);font-size:2rem;color:var(--goldd);line-height:1}
@@ -111,12 +111,12 @@ h2 em,h1 em{font-style:italic;font-weight:400;color:var(--gold)}
 .sv-ctl svg{width:18px;height:18px}
 .sv-trk{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 72px)/4);gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:6px 2px 24px}
 .sv-trk::-webkit-scrollbar{display:none}
-.sv-c{scroll-snap-align:start;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:30px 26px;display:flex;flex-direction:column;transition:.3s;position:relative;overflow:hidden}
+.sv-c{scroll-snap-align:start;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:12px 12px 26px;display:flex;flex-direction:column;transition:.3s;position:relative;overflow:hidden}
 .sv-c:hover{transform:translateY(-6px);box-shadow:var(--sh);border-color:transparent}
 .sv-c:before{content:"";position:absolute;left:0;top:0;height:4px;width:0;background:var(--gold);transition:.4s}
 .sv-c:hover:before{width:100%}
-.sv-n{font-family:var(--serif);font-size:.95rem;color:var(--gold);margin-bottom:22px}
-.sv-ic{width:58px;height:58px;border-radius:16px;background:var(--navy);color:var(--gold2);display:grid;place-items:center;margin-bottom:22px}
+.sv-im{position:relative;aspect-ratio:4/3;border-radius:16px;overflow:hidden;margin-bottom:-29px}.sv-im img{width:100%;height:100%;object-fit:cover;transition:.6s}.sv-c:hover .sv-im img{transform:scale(1.05)}.sv-n{position:absolute;top:12px;left:14px;font-family:var(--serif);font-size:.85rem;color:#fff;background:rgba(8,17,31,.55);backdrop-filter:blur(6px);padding:3px 10px;border-radius:99px}.sv-c h3,.sv-c p,.sv-c a,.sv-ic{margin-left:14px;margin-right:14px}
+.sv-ic{position:relative;width:58px;height:58px;border-radius:16px;background:var(--navy);color:var(--gold2);display:grid;place-items:center;margin-bottom:18px;border:4px solid #fff}
 .sv-ic svg{width:26px;height:26px}
 .sv-c h3{font-size:1.4rem;margin-bottom:10px}
 .sv-c p{color:var(--muted);font-size:.94rem;flex:1;margin-bottom:22px}
@@ -409,7 +409,7 @@ h2 em,h1 em{font-style:italic;font-weight:400;color:var(--gold)}
       </div>
     </div>
     <div class="hx-vis">
-      <div class="hx-img"><img src="https://charlottefelixcleaning.ca/premium-cleaning-service-final.jpg" alt="Charlotte Cleaning Service team ready for a home cleaning in Edmonton"></div>
+      <div class="hx-img"><img src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?auto=format&fit=crop&w=1400&q=80" alt="Bright, freshly cleaned living room in an Edmonton home"></div>
       <div class="hx-rate"><b>5/5</b><div class="stars">★★★★★</div><small>Client reviews</small></div>
       <div class="hx-mil"><b>10%</b><span>Discount for military members &amp; veterans</span></div>
     </div>
@@ -428,12 +428,12 @@ h2 em,h1 em{font-style:italic;font-weight:400;color:var(--gold)}
     </div>
   </div>
   <div class="sv-trk" id="svt">
-    <article class="sv-c"><span class="sv-n">01</span><div class="sv-ic"><svg><use href="#i-home"/></svg></div><h3>House Cleaning</h3><p>Complete home cleaning: kitchens, bathrooms, bedrooms, living areas. Spotless results every time.</p><a href="#estimate">Get an estimate<svg><use href="#i-ar"/></svg></a></article>
-    <article class="sv-c"><span class="sv-n">02</span><div class="sv-ic"><svg><use href="#i-off"/></svg></div><h3>Office Cleaning</h3><p>Professional workspace cleaning for offices and businesses. Keep your team in a healthy environment.</p><a href="#estimate">Get an estimate<svg><use href="#i-ar"/></svg></a></article>
-    <article class="sv-c"><span class="sv-n">03</span><div class="sv-ic"><svg><use href="#i-cl"/></svg></div><h3>Clinic Cleaning</h3><p>Healthcare-grade cleaning with a Health Care Aide background. Rigorous hygiene and safety standards.</p><a href="#estimate">Get an estimate<svg><use href="#i-ar"/></svg></a></article>
-    <article class="sv-c"><span class="sv-n">04</span><div class="sv-ic"><svg><use href="#i-sp"/></svg></div><h3>Deep Cleaning</h3><p>Intensive cleaning for kitchens, bathrooms, and windows. We reach every corner for a brand-new feel.</p><a href="#estimate">Get an estimate<svg><use href="#i-ar"/></svg></a></article>
-    <article class="sv-c"><span class="sv-n">05</span><div class="sv-ic"><svg><use href="#i-box"/></svg></div><h3>Move-in / Move-out</h3><p>Start fresh or leave spotless. Complete cleaning before or after your move.</p><a href="#estimate">Get an estimate<svg><use href="#i-ar"/></svg></a></article>
-    <article class="sv-c"><span class="sv-n">06</span><div class="sv-ic"><svg><use href="#i-cus"/></svg></div><h3>Custom Services</h3><p>Tailored cleaning plans to meet your unique needs. We adapt to you.</p><a href="#estimate">Get an estimate<svg><use href="#i-ar"/></svg></a></article>
+    <article class="sv-c"><div class="sv-im"><img src="https://images.unsplash.com/photo-1565538810643-b5bdb714032a?auto=format&fit=crop&w=700&q=80" alt="Clean kitchen counter and sink" loading="lazy"><span class="sv-n">01</span></div><div class="sv-ic"><svg><use href="#i-home"/></svg></div><h3>House Cleaning</h3><p>Complete home cleaning: kitchens, bathrooms, bedrooms, living areas. Spotless results every time.</p><a href="#estimate">Get an estimate<svg><use href="#i-ar"/></svg></a></article>
+    <article class="sv-c"><div class="sv-im"><img src="https://images.unsplash.com/photo-1781637590564-01c65dbf2039?auto=format&fit=crop&w=700&q=80" alt="Office carpet being vacuumed" loading="lazy"><span class="sv-n">02</span></div><div class="sv-ic"><svg><use href="#i-off"/></svg></div><h3>Office Cleaning</h3><p>Professional workspace cleaning for offices and businesses. Keep your team in a healthy environment.</p><a href="#estimate">Get an estimate<svg><use href="#i-ar"/></svg></a></article>
+    <article class="sv-c"><div class="sv-im"><img src="https://images.unsplash.com/photo-1669101602108-fa5ba89507ee?auto=format&fit=crop&w=700&q=80" alt="Clinic floor being mopped" loading="lazy"><span class="sv-n">03</span></div><div class="sv-ic"><svg><use href="#i-cl"/></svg></div><h3>Clinic Cleaning</h3><p>Healthcare-grade cleaning with a Health Care Aide background. Rigorous hygiene and safety standards.</p><a href="#estimate">Get an estimate<svg><use href="#i-ar"/></svg></a></article>
+    <article class="sv-c"><div class="sv-im"><img src="https://images.unsplash.com/photo-1786204697642-328c597b6f05?auto=format&fit=crop&w=700&q=80" alt="Cabinets being detail cleaned" loading="lazy"><span class="sv-n">04</span></div><div class="sv-ic"><svg><use href="#i-sp"/></svg></div><h3>Deep Cleaning</h3><p>Intensive cleaning for kitchens, bathrooms, and windows. We reach every corner for a brand-new feel.</p><a href="#estimate">Get an estimate<svg><use href="#i-ar"/></svg></a></article>
+    <article class="sv-c"><div class="sv-im"><img src="https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=700&q=80" alt="Empty bright home ready for move-in" loading="lazy"><span class="sv-n">05</span></div><div class="sv-ic"><svg><use href="#i-box"/></svg></div><h3>Move-in / Move-out</h3><p>Start fresh or leave spotless. Complete cleaning before or after your move.</p><a href="#estimate">Get an estimate<svg><use href="#i-ar"/></svg></a></article>
+    <article class="sv-c"><div class="sv-im"><img src="https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?auto=format&fit=crop&w=700&q=80" alt="Gloved hand with cleaning spray" loading="lazy"><span class="sv-n">06</span></div><div class="sv-ic"><svg><use href="#i-cus"/></svg></div><h3>Custom Services</h3><p>Tailored cleaning plans to meet your unique needs. We adapt to you.</p><a href="#estimate">Get an estimate<svg><use href="#i-ar"/></svg></a></article>
   </div>
   <div class="sv-bar"><i id="svb"></i></div>
 </div></section>
@@ -520,12 +520,12 @@ h2 em,h1 em{font-style:italic;font-weight:400;color:var(--gold)}
 
 <section class="ga" id="gallery" aria-labelledby="ga-h"><div class="wrap">
   <div class="ga-hd">
-    <div><span class="tag rv"><svg><use href="#i-sp"/></svg>Our results</span><h2 id="ga-h" class="rv d1">Before <em>&amp;</em> after</h2></div>
+    <div><span class="tag rv"><svg><use href="#i-sp"/></svg>Additional services</span><h2 id="ga-h" class="rv d1">Sofa, carpet <em>&amp; upholstery</em></h2></div>
     <p class="rv d2">Sofa deep cleaning and carpet &amp; upholstery cleaning.</p>
   </div>
   <div class="ga-g">
-    <div class="ga-c rv"><div class="im"><img src="https://charlottefelixcleaning.ca/sofa-deep-cleaning.jpg" alt="Sofa deep cleaning before and after in Edmonton" loading="lazy"></div><div class="cap"><h3>Sofa Deep Cleaning</h3><span>Before / after</span></div></div>
-    <div class="ga-c rv d1"><div class="im"><img src="https://charlottefelixcleaning.ca/carpet-upholstery-cleaning.jpg" alt="Carpet and upholstery cleaning before and after" loading="lazy"></div><div class="cap"><h3>Carpet &amp; Upholstery Cleaning</h3><span>Before / after</span></div></div>
+    <div class="ga-c rv"><div class="im"><img src="https://images.unsplash.com/photo-1686178827149-6d55c72d81df?auto=format&fit=crop&w=900&q=80" alt="Upholstery being deep cleaned with an extraction tool" loading="lazy"></div><div class="cap"><h3>Sofa Deep Cleaning</h3></div></div>
+    <div class="ga-c rv d1"><div class="im"><img src="https://images.unsplash.com/photo-1527515673510-8aa78ce21f9b?auto=format&fit=crop&w=900&q=80" alt="Vacuuming a patterned area rug" loading="lazy"></div><div class="cap"><h3>Carpet &amp; Upholstery Cleaning</h3></div></div>
   </div>
 </div></section>
 
