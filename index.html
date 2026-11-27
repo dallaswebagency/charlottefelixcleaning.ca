@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Charlotte Cleaning Service – Edmonton | Professional Cleaning</title>
+<meta name="description" content="Family-owned residential and commercial cleaning in Edmonton, St. Albert, Sherwood Park and Morinville. Licensed and insured. Free estimates. 10% military discount.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0E1A2E;--deep:#08111F;--ink:#16223A;--gold:#C9A24E;--gold2:#E4C77F;--goldd:#A9822F;
+  --paper:#FBF8F2;--cream:#F4EEE1;--sand:#EDE3CF;--muted:#5C6578;--line:rgba(14,26,46,.12);
+  --serif:'Fraunces',Georgia,serif;--sans:'Plus Jakarta Sans',system-ui,sans-serif;
+  --sh:0 28px 60px -32px rgba(8,17,31,.55);--r:22px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1200px,92%);margin:0 auto}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.08;letter-spacing:-.01em}
+h2{font-size:clamp(2rem,4vw,3.1rem)}
+h2 em,h1 em{font-style:italic;font-weight:400;color:var(--gold)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--goldd);background:rgba(201,162,78,.12);border:1px solid rgba(201,162,78,.3);padding:7px 14px;border-radius:99px;margin-bottom:18px}
+.tag svg{width:13px;height:13px}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:.95rem;padding:15px 26px;border-radius:99px;transition:.25s;cursor:pointer;border:0;font-family:var(--sans)}
+.btn svg{width:17px;height:17px}
+.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--deep);box-shadow:0 12px 30px -12px rgba(201,162,78,.8)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 18px 36px -12px rgba(201,162,78,.9)}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.35);color:#fff;background:rgba(255,255,255,.06);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.btn-dark{background:var(--navy);color:#fff}
+.btn-dark:hover{background:var(--ink)}
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.js .rv.in{opacity:1;transform:none}
+.d1{transition-delay:.08s!important}.d2{transition-delay:.16s!important}.d3{transition-delay:.24s!important}
+
+/* top bar */
+.tb{background:var(--deep);color:#C9CFDA;font-size:.8rem}
+.tb .wrap{display:flex;justify-content:space-between;align-items:center;padding:9px 0;gap:16px}
+.tb span{display:inline-flex;align-items:center;gap:8px}
+.tb svg{width:14px;height:14px;color:var(--gold)}
+/* nav */
+.nv{position:sticky;top:0;z-index:50;transition:.3s}
+.nv-in{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0}
+.nv.stuck{background:rgba(251,248,242,.94);backdrop-filter:blur(12px);box-shadow:0 10px 30px -20px rgba(8,17,31,.4)}
+.logo{display:flex;flex-direction:column;line-height:1}
+.logo b{font-family:var(--serif);font-size:1.75rem;font-weight:700;color:var(--goldd)}
+.logo small{font-size:.6rem;letter-spacing:.32em;color:var(--ink);font-weight:700;margin-top:4px}
+.nv-l{display:flex;gap:30px;font-weight:600;font-size:.92rem}
+.nv-l a{position:relative;padding:4px 0}
+.nv-l a:after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--gold);transition:.25s}
+.nv-l a:hover:after{width:100%}
+.nv-r{display:flex;align-items:center;gap:16px}
+.nv-ph{display:flex;align-items:center;gap:10px;font-size:.78rem;color:var(--muted)}
+.nv-ph b{display:block;color:var(--ink);font-size:1rem}
+.nv-ci{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--cream);color:var(--goldd)}
+.nv-ci svg{width:18px;height:18px}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:24px;height:2px;background:var(--ink);margin:5px auto;transition:.3s}
+.mnav{position:fixed;inset:0;background:var(--deep);z-index:60;display:flex;flex-direction:column;padding:28px 8%;transform:translateX(100%);transition:.4s}
+.mnav.open{transform:none}
+.mnav-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:40px}
+.mnav-h .logo small{color:#fff}
+.mnav-x{background:none;border:0;color:#fff;font-size:2rem;cursor:pointer}
+.mnav-l a{display:block;font-family:var(--serif);font-size:2rem;color:#fff;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.mnav .btn{margin-top:30px;justify-content:center}
+
+/* hero */
+.hx{padding:8px 0 0}
+.hx-card{position:relative;border-radius:32px;overflow:hidden;background:radial-gradient(120% 120% at 0% 0%,#1B2B47 0%,var(--navy) 45%,var(--deep) 100%);color:#fff;display:grid;grid-template-columns:1.05fr .95fr;min-height:640px;isolation:isolate}
+.hx-card:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 46px,rgba(255,255,255,.018) 46px 47px);z-index:-1}
+.hx-txt{padding:72px 0 64px 64px;display:flex;flex-direction:column;justify-content:center}
+.hx-txt .tag{color:var(--gold2);background:rgba(201,162,78,.14);border-color:rgba(228,199,127,.35)}
+.hx h1{font-size:clamp(2.6rem,5.2vw,4.6rem);margin-bottom:22px}
+.hx h1 em{color:var(--gold2)}
+.hx-p{font-size:1.1rem;color:#C9D0DD;max-width:500px;margin-bottom:30px}
+.hx-btns{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:34px}
+.hx-chk{display:flex;flex-wrap:wrap;gap:10px 22px;font-size:.88rem;color:#DCE1EA}
+.hx-chk span{display:inline-flex;align-items:center;gap:8px}
+.hx-chk i{width:20px;height:20px;border-radius:50%;background:var(--gold);display:grid;place-items:center;color:var(--deep)}
+.hx-chk i svg{width:11px;height:11px}
+.hx-vis{position:relative;padding:34px 34px 34px 0}
+.hx-img{position:relative;height:100%;min-height:520px;border-radius:24px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
+.hx-img img{width:100%;height:100%;object-fit:cover;object-position:center 35%}
+.hx-img:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,17,31,0) 55%,rgba(8,17,31,.55))}
+.hx-mil{position:absolute;left:-46px;bottom:70px;background:var(--paper);color:var(--ink);border-radius:18px;padding:16px 20px;display:flex;align-items:center;gap:14px;box-shadow:var(--sh);z-index:2;max-width:270px}
+.hx-mil b{font-family:var(--serif);font-size:2rem;color:var(--goldd);line-height:1}
+.hx-mil span{font-size:.82rem;font-weight:600;line-height:1.35}
+.hx-rate{position:absolute;right:58px;top:62px;background:rgba(8,17,31,.72);backdrop-filter:blur(10px);border:1px solid rgba(228,199,127,.35);border-radius:16px;padding:12px 18px;z-index:2;text-align:center}
+.hx-rate b{font-family:var(--serif);font-size:1.6rem;color:var(--gold2)}
+.stars{color:var(--gold);letter-spacing:2px;font-size:.9rem}
+.hx-rate small{display:block;font-size:.72rem;color:#C9D0DD}
+
+/* strip of areas */
+.ar-strip{padding:34px 0 10px}
+.ar-strip .wrap{display:flex;align-items:center;justify-content:center;gap:14px 34px;flex-wrap:wrap;color:var(--muted);font-weight:600;font-size:.92rem}
+.ar-strip b{font-family:var(--serif);color:var(--ink);font-size:1.05rem;font-weight:600}
+.ar-strip i{width:6px;height:6px;border-radius:50%;background:var(--gold)}
+
+/* services */
+.sv{padding:90px 0 80px}
+.sv-hd{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:44px}
+.sv-hd p{color:var(--muted);max-width:420px}
+.sv-ctl{display:flex;gap:10px}
+.sv-ctl button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--line);background:#fff;cursor:pointer;display:grid;place-items:center;transition:.25s}
+.sv-ctl button:hover{background:var(--navy);color:#fff}
+.sv-ctl svg{width:18px;height:18px}
+.sv-trk{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 72px)/4);gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:6px 2px 24px}
+.sv-trk::-webkit-scrollbar{display:none}
+.sv-c{scroll-snap-align:start;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:30px 26px;display:flex;flex-direction:column;transition:.3s;position:relative;overflow:hidden}
+.sv-c:hover{transform:translateY(-6px);box-shadow:var(--sh);border-color:transparent}
+.sv-c:before{content:"";position:absolute;left:0;top:0;height:4px;width:0;background:var(--gold);transition:.4s}
+.sv-c:hover:before{width:100%}
+.sv-n{font-family:var(--serif);font-size:.95rem;color:var(--gold);margin-bottom:22px}
+.sv-ic{width:58px;height:58px;border-radius:16px;background:var(--navy);color:var(--gold2);display:grid;place-items:center;margin-bottom:22px}
+.sv-ic svg{width:26px;height:26px}
+.sv-c h3{font-size:1.4rem;margin-bottom:10px}
+.sv-c p{color:var(--muted);font-size:.94rem;flex:1;margin-bottom:22px}
+.sv-c a{font-weight:700;font-size:.88rem;color:var(--goldd);display:inline-flex;gap:8px;align-items:center}
+.sv-c a svg{width:15px;height:15px}
+.sv-bar{height:3px;background:var(--line);border-radius:3px;overflow:hidden}
+.sv-bar i{display:block;height:100%;width:30%;background:linear-gradient(90deg,var(--goldd),var(--gold2));transition:.3s}
+
+/* pricing */
+.pr{padding:100px 0;background:var(--cream);position:relative;overflow:hidden}
+.pr:before{content:"";position:absolute;right:-180px;top:-180px;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,rgba(201,162,78,.22),transparent 70%)}
+.pr-hd{text-align:center;max-width:720px;margin:0 auto 46px}
+.pr-hd p{color:var(--muted);margin-top:14px}
+.pr-sw{display:inline-flex;background:#fff;border-radius:99px;padding:6px;margin-top:26px;box-shadow:0 10px 30px -20px rgba(8,17,31,.4)}
+.pr-sw button{border:0;background:none;padding:12px 26px;border-radius:99px;font-weight:700;font-family:var(--sans);cursor:pointer;color:var(--muted);transition:.25s}
+.pr-sw button.on{background:var(--navy);color:#fff}
+.pr-g{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:1020px;margin:0 auto}
+.pr-c{background:#fff;border-radius:var(--r);padding:34px 30px;text-align:center;border:1px solid var(--line);transition:.3s;position:relative}
+.pr-c.mid{background:var(--navy);color:#fff;transform:translateY(-12px);box-shadow:var(--sh)}
+.pr-c.mid .pr-sz{color:#C9D0DD}
+.pr-pop{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--gold);color:var(--deep);font-size:.7rem;font-weight:800;letter-spacing:.12em;padding:6px 14px;border-radius:99px;text-transform:uppercase}
+.pr-sz{font-weight:600;color:var(--muted);font-size:.95rem}
+.pr-c h3{font-size:1.35rem;margin:6px 0 18px}
+.pr-st{font-size:.75rem;text-transform:uppercase;letter-spacing:.14em;color:var(--goldd);font-weight:700}
+.pr-c.mid .pr-st{color:var(--gold2)}
+.pr-amt{font-family:var(--serif);font-size:3.4rem;font-weight:600;line-height:1.1;margin:4px 0 22px}
+.pr-amt sup{font-size:1.4rem;vertical-align:top;position:relative;top:10px}
+.pr-c .btn{width:100%;justify-content:center}
+.pr-c:not(.mid) .btn{background:var(--cream);color:var(--ink)}
+.pr-c:not(.mid) .btn:hover{background:var(--navy);color:#fff}
+.pr-ls{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:1020px;margin:46px auto 0}
+.pr-box{background:#fff;border-radius:var(--r);padding:30px 32px;border:1px solid var(--line)}
+.pr-box h4{font-family:var(--serif);font-size:1.2rem;font-weight:600;margin-bottom:16px}
+.pr-box ul{list-style:none;display:grid;gap:10px}
+.pr-box li{display:flex;gap:12px;align-items:flex-start;font-size:.94rem;color:var(--muted)}
+.pr-box li i{flex:none;width:20px;height:20px;border-radius:50%;background:rgba(201,162,78,.16);color:var(--goldd);display:grid;place-items:center;margin-top:2px}
+.pr-box li i svg{width:11px;height:11px}
+.pr-off{max-width:1020px;margin:24px auto 0;display:flex;align-items:center;justify-content:space-between;gap:20px;background:var(--navy);color:#fff;border-radius:var(--r);padding:22px 30px}
+.pr-off b{font-family:var(--serif);font-size:2.2rem;color:var(--gold2);margin-right:16px}
+.pr-off p{color:#C9D0DD;font-size:.9rem}
+.pr-note{max-width:1020px;margin:18px auto 0;font-size:.82rem;color:var(--muted);text-align:center}
+
+/* about */
+.ab{padding:110px 0}
+.ab-g{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.ab-vis{position:relative}
+.ab-big{background:var(--navy);border-radius:28px;padding:48px 40px;color:#fff;position:relative;overflow:hidden}
+.ab-big:after{content:"";position:absolute;right:-60px;bottom:-60px;width:220px;height:220px;border-radius:50%;border:30px solid rgba(201,162,78,.14)}
+.ab-big .num{font-family:var(--serif);font-size:7rem;line-height:.9;font-weight:600;background:linear-gradient(180deg,var(--gold2),var(--goldd));-webkit-background-clip:text;background-clip:text;color:transparent}
+.ab-big p{font-size:1.05rem;color:#C9D0DD;max-width:300px;margin-top:10px}
+.ab-pills{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}
+.ab-pill{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;gap:12px;align-items:center}
+.ab-pill i{flex:none;width:42px;height:42px;border-radius:12px;background:var(--cream);color:var(--goldd);display:grid;place-items:center}
+.ab-pill i svg{width:20px;height:20px}
+.ab-pill b{display:block;font-size:.92rem}
+.ab-pill small{color:var(--muted);font-size:.8rem}
+.ab-txt p{color:var(--muted);margin-bottom:16px;font-size:1.02rem}
+.ab-txt h2{margin-bottom:24px}
+.ab-txt .lead{font-size:1.15rem;color:var(--ink);font-weight:500}
+.ab-team{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:28px 0}
+.ab-m{border-left:3px solid var(--gold);padding:4px 0 4px 18px}
+.ab-m h4{font-family:var(--serif);font-size:1.25rem;font-weight:600}
+.ab-m p{font-size:.9rem;margin:6px 0 0}
+
+/* reviews */
+.rvw{background:var(--deep);color:#fff;padding:110px 0;position:relative;overflow:hidden}
+.rvw:before{content:"";position:absolute;right:-200px;top:-150px;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(201,162,78,.16),transparent 65%)}
+.rvw-g{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:center;position:relative}
+.rvw .tag{color:var(--gold2)}
+.rvw h2 em{color:var(--gold2)}
+.rvw-sc{display:flex;align-items:center;gap:16px;margin:28px 0;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:16px 20px;width:max-content}
+.rvw-sc b{font-family:var(--serif);font-size:2.4rem;color:var(--gold2);line-height:1}
+.rvw-sc small{display:block;color:#AEB6C5;font-size:.8rem}
+.rvw-nav{display:flex;gap:10px}
+.rvw-nav button{width:48px;height:48px;border-radius:50%;border:1.5px solid rgba(255,255,255,.25);background:none;color:#fff;cursor:pointer;display:grid;place-items:center;transition:.25s}
+.rvw-nav button:hover{background:var(--gold);color:var(--deep);border-color:var(--gold)}
+.rvw-nav svg{width:18px;height:18px}
+.rvw-card{background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.12);border-radius:28px;padding:50px 46px 40px;position:relative;min-height:380px;display:flex;flex-direction:column}
+.rvw-q{font-family:var(--serif);font-size:6rem;line-height:.6;color:var(--gold);height:40px}
+.rvw-sl{position:relative;flex:1}
+.rvw-it{position:absolute;inset:0;opacity:0;transition:opacity .6s;pointer-events:none}
+.rvw-it.on{opacity:1;position:relative;pointer-events:auto}
+.rvw-it p{font-family:var(--serif);font-style:italic;font-size:1.4rem;line-height:1.5;color:#EEF1F6}
+.rvw-who{display:flex;align-items:center;gap:14px;margin-top:26px}
+.rvw-av{width:46px;height:46px;border-radius:50%;background:var(--gold);color:var(--deep);display:grid;place-items:center;font-weight:800;font-family:var(--serif);font-size:1.2rem}
+.rvw-who b{display:block}
+.rvw-who small{color:#AEB6C5;font-size:.82rem}
+.rvw-dots{display:flex;gap:8px;margin-top:30px}
+.rvw-dots button{width:30px;height:4px;border-radius:4px;border:0;background:rgba(255,255,255,.2);cursor:pointer;transition:.3s}
+.rvw-dots button.on{background:var(--gold);width:54px}
+
+/* gallery */
+.ga{padding:100px 0 60px}
+.ga-hd{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:40px}
+.ga-hd p{color:var(--muted);max-width:380px}
+.ga-g{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.ga-c{border-radius:var(--r);overflow:hidden;background:#fff;border:1px solid var(--line);transition:.3s}
+.ga-c:hover{box-shadow:var(--sh);transform:translateY(-4px)}
+.ga-c .im{aspect-ratio:4/3;overflow:hidden;background:var(--cream)}
+.ga-c img{width:100%;height:100%;object-fit:cover;transition:.6s}
+.ga-c:hover img{transform:scale(1.04)}
+.ga-c div.cap{padding:18px 22px;display:flex;justify-content:space-between;align-items:center}
+.ga-c h3{font-size:1.2rem}
+.ga-c span{font-size:.75rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--goldd)}
+
+/* areas */
+.cv{padding:60px 0 100px}
+.cv-box{background:var(--navy);border-radius:32px;padding:60px;display:grid;grid-template-columns:1fr 1.1fr;gap:50px;color:#fff;position:relative;overflow:hidden}
+.cv-box:after{content:"";position:absolute;inset:0;background:radial-gradient(60% 80% at 100% 100%,rgba(201,162,78,.18),transparent 60%);pointer-events:none}
+.cv .tag{color:var(--gold2)}
+.cv h2 em{color:var(--gold2)}
+.cv-box>div:first-child p{color:#C9D0DD;margin:18px 0 28px}
+.cv-l{display:grid;grid-template-columns:1fr 1fr;gap:14px;position:relative;z-index:1}
+.cv-i{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:22px;transition:.3s}
+.cv-i:hover{background:rgba(201,162,78,.14);border-color:rgba(228,199,127,.4)}
+.cv-i i{width:40px;height:40px;border-radius:50%;background:var(--gold);color:var(--deep);display:grid;place-items:center;margin-bottom:14px}
+.cv-i i svg{width:18px;height:18px}
+.cv-i h3{font-size:1.25rem}
+.cv-i p{font-size:.85rem;color:#AEB6C5;margin-top:4px}
+
+/* quote */
+.qt{padding:110px 0;background:var(--cream)}
+.qt-g{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:start}
+.qt-txt h2{margin-bottom:18px}
+.qt-txt>p{color:var(--muted);margin-bottom:26px;font-size:1.05rem}
+.qt-ct{display:grid;gap:14px}
+.qt-ct a,.qt-ct div{display:flex;gap:16px;align-items:center;background:#fff;border-radius:18px;padding:18px 20px;border:1px solid var(--line);transition:.25s}
+.qt-ct a:hover{border-color:var(--gold);transform:translateX(4px)}
+.qt-ct i{flex:none;width:46px;height:46px;border-radius:14px;background:var(--navy);color:var(--gold2);display:grid;place-items:center}
+.qt-ct i svg{width:20px;height:20px}
+.qt-ct small{display:block;color:var(--muted);font-size:.8rem}
+.qt-ct b{font-size:1.02rem;word-break:break-all}
+.qz{background:#fff;border-radius:28px;padding:40px;box-shadow:var(--sh);border:1px solid var(--line)}
+.qz h3{font-size:1.5rem;margin-bottom:6px}
+.qz>p{color:var(--muted);font-size:.92rem;margin-bottom:24px}
+.qz-nav{display:flex;gap:10px;margin-bottom:10px}
+.qz-nav span{flex:1;font-size:.78rem;font-weight:700;color:var(--muted);display:flex;gap:8px;align-items:center}
+.qz-nav span i{width:26px;height:26px;border-radius:50%;background:var(--cream);display:grid;place-items:center;font-style:normal;font-size:.75rem}
+.qz-nav span.on{color:var(--ink)}
+.qz-nav span.on i{background:var(--navy);color:var(--gold2)}
+.qz-pr{height:4px;background:var(--cream);border-radius:4px;margin-bottom:26px;overflow:hidden}
+.qz-pr i{display:block;height:100%;width:50%;background:linear-gradient(90deg,var(--goldd),var(--gold2));transition:.4s}
+.qz-st{display:none}
+.qz-st.on{display:block;animation:fd .4s}
+@keyframes fd{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.qz label.l{display:block;font-weight:700;font-size:.85rem;margin:0 0 10px}
+.qz-opts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:22px}
+.qz-opts label{cursor:pointer}
+.qz-opts input{position:absolute;opacity:0}
+.qz-opts span{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;border:1.5px solid var(--line);border-radius:16px;padding:16px 8px;font-weight:600;font-size:.85rem;transition:.2s}
+.qz-opts span svg{width:22px;height:22px;color:var(--goldd)}
+.qz-opts input:checked+span{background:var(--navy);color:#fff;border-color:var(--navy)}
+.qz-opts input:checked+span svg{color:var(--gold2)}
+.qz-f{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+.qz input[type=text],.qz input[type=tel],.qz input[type=email],.qz textarea{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:14px 16px;font-family:var(--sans);font-size:.95rem;background:var(--paper);transition:.2s}
+.qz input:focus,.qz textarea:focus{outline:0;border-color:var(--gold);background:#fff}
+.qz textarea{min-height:110px;resize:vertical;margin-bottom:16px}
+.qz-btns{display:flex;gap:12px}
+.qz-btns .btn{flex:1;justify-content:center}
+.qz-back{background:var(--cream);color:var(--ink)}
+.qz small.n{display:block;text-align:center;color:var(--muted);font-size:.8rem;margin-top:14px}
+.qz-done{text-align:center;padding:30px 0}
+.qz-done i{width:70px;height:70px;border-radius:50%;background:var(--gold);color:var(--deep);display:grid;place-items:center;margin:0 auto 18px}
+.qz-done i svg{width:30px;height:30px}
+
+/* cta + footer */
+.ft{background:var(--deep);color:#C9CFDA}
+.ft-cta{display:flex;justify-content:space-between;align-items:center;gap:30px;padding:70px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.ft-cta h2{color:#fff;font-size:clamp(1.9rem,3.4vw,2.8rem)}
+.ft-cta h2 em{color:var(--gold2)}
+.ft-cta .bt{display:flex;gap:14px;flex-wrap:wrap}
+.ft-g{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:40px;padding:60px 0}
+.ft-g .logo small{color:#fff}
+.ft-g>div>p{margin-top:16px;font-size:.9rem;max-width:300px}
+.ft h5{color:#fff;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:18px}
+.ft ul{list-style:none;display:grid;gap:10px;font-size:.92rem}
+.ft ul a:hover{color:var(--gold2)}
+.ft-c li{display:flex;gap:10px;align-items:flex-start}
+.ft-c svg{width:16px;height:16px;color:var(--gold);flex:none;margin-top:4px}
+.ft-b{border-top:1px solid rgba(255,255,255,.1);padding:22px 0;font-size:.82rem;display:flex;justify-content:space-between}
+
+/* mobile action bar */
+.mbar{display:none}
+
+@media(max-width:1080px){
+  .nv-l,.nv-ph{display:none}.burger{display:block}
+  .hx-card{grid-template-columns:1fr}
+  .hx-txt{padding:56px 40px 20px}
+  .hx-vis{padding:0 28px 28px}
+  .hx-img{min-height:380px}
+  .hx-mil{left:46px;bottom:52px}
+  .hx-rate{right:52px;top:22px}
+  .sv-trk{grid-auto-columns:calc((100% - 24px)/2)}
+  .ab-g,.rvw-g,.qt-g,.cv-box{grid-template-columns:1fr;gap:44px}
+  .ft-g{grid-template-columns:1fr 1fr}
+}
+@media(max-width:720px){
+  .tb .wrap span:not(:first-child){display:none}
+  .nv-r .btn{display:none}
+  .hx-txt{padding:44px 24px 16px}
+  .hx-vis{padding:0 14px 14px}
+  .hx-img{min-height:300px}
+  .hx-mil{left:28px;bottom:30px;padding:12px 16px}
+  .hx-rate{right:28px;top:16px}
+  .hx-btns .btn{flex:1;justify-content:center}
+  .sv{padding:70px 0 60px}
+  .sv-hd,.ga-hd{flex-direction:column;align-items:flex-start}
+  .sv-trk{grid-auto-columns:84%}
+  .pr-g,.pr-ls,.ga-g,.cv-l,.ab-team{grid-template-columns:1fr}
+  .pr-c.mid{transform:none}
+  .pr-off{flex-direction:column;text-align:center}
+  .cv-box{padding:36px 24px}
+  .rvw-card{padding:38px 26px 30px}
+  .rvw-it p{font-size:1.15rem}
+  .qz{padding:28px 20px}
+  .qz-opts{grid-template-columns:repeat(2,1fr)}
+  .qz-f{grid-template-columns:1fr}
+  .ft-cta{flex-direction:column;align-items:flex-start}
+  .ft-g{grid-template-columns:1fr}
+  .ft-b{flex-direction:column;gap:6px;padding-bottom:90px}
+  .mbar{display:grid;grid-template-columns:1fr 1.3fr;gap:10px;position:fixed;left:12px;right:12px;bottom:12px;z-index:40;background:rgba(8,17,31,.94);backdrop-filter:blur(10px);padding:10px;border-radius:20px;box-shadow:0 20px 40px -10px rgba(0,0,0,.5)}
+  .mbar a{display:flex;align-items:center;justify-content:center;gap:8px;padding:14px;border-radius:14px;font-weight:700;font-size:.92rem}
+  .mbar a svg{width:17px;height:17px}
+  .mbar .c{background:rgba(255,255,255,.1);color:#fff}
+  .mbar .e{background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--deep)}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="i-ph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-ml" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-al" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></symbol>
+  <symbol id="i-ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-sp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="i-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/></symbol>
+  <symbol id="i-cl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></symbol>
+  <symbol id="i-cus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></symbol>
+  <symbol id="i-sh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-med" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="15" r="6"/><path d="M8.5 10 6 2h4l2 5 2-5h4l-2.5 8"/><path d="m12 12 .9 1.9 2.1.3-1.5 1.4.4 2.1-1.9-1-1.9 1 .4-2.1-1.5-1.4 2.1-.3z"/></symbol>
+  <symbol id="i-fam" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 21v-2a5 5 0 0 1 5-5h2a5 5 0 0 1 5 5v2M15 21v-1.5a4 4 0 0 1 4-4 3 3 0 0 1 2 .8"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+</svg>
+
+<div class="tb"><div class="wrap">
+  <span><svg><use href="#i-pin"/></svg>Edmonton · St. Albert · Sherwood Park · Sturgeon County</span>
+  <span><svg><use href="#i-sh"/></svg>Licensed &amp; insured · Free estimates</span>
+  <span><svg><use href="#i-ml"/></svg>c.k.cleaningservice1990@gmail.com</span>
+</div></div>
+
+<header class="nv" id="nv"><div class="wrap nv-in">
+  <a href="#" class="logo" aria-label="Charlotte Cleaning Service home"><b>Charlotte</b><small>CLEANING SERVICE</small></a>
+  <nav class="nv-l" aria-label="Main">
+    <a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#areas">Areas</a><a href="#estimate">Contact</a>
+  </nav>
+  <div class="nv-r">
+    <a href="tel:4185738067" class="nv-ph"><span class="nv-ci"><svg><use href="#i-ph"/></svg></span><span>Call or text<b>418-573-8067</b></span></a>
+    <a href="#estimate" class="btn btn-gold">Free Estimate<svg><use href="#i-ar"/></svg></a>
+    <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</div></header>
+
+<div class="mnav" id="mnav">
+  <div class="mnav-h"><a href="#" class="logo"><b>Charlotte</b><small>CLEANING SERVICE</small></a><button class="mnav-x" id="mx" aria-label="Close menu">&times;</button></div>
+  <div class="mnav-l"><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#areas">Areas</a><a href="#estimate">Contact</a></div>
+  <a href="#estimate" class="btn btn-gold">Free Estimate<svg><use href="#i-ar"/></svg></a>
+</div>
+
+<main>
+<section class="hx" aria-labelledby="hx-h"><div class="wrap">
+  <div class="hx-card">
+    <div class="hx-txt">
+      <span class="tag rv"><svg><use href="#i-sp"/></svg>Professional cleaning · Edmonton</span>
+      <h1 id="hx-h" class="rv d1">Your home deserves more than clean. It deserves <em>perfection.</em></h1>
+      <p class="hx-p rv d2">Professional residential &amp; commercial cleaning in Edmonton, St. Albert &amp; Sturgeon County. Homes, offices and clinics.</p>
+      <div class="hx-btns rv d2">
+        <a href="#estimate" class="btn btn-gold">Get a Free Estimate<svg><use href="#i-ar"/></svg></a>
+        <a href="tel:4185738067" class="btn btn-ghost"><svg><use href="#i-ph"/></svg>Call Now</a>
+      </div>
+      <div class="hx-chk rv d3">
+        <span><i><svg><use href="#i-ck"/></svg></i>Insured</span>
+        <span><i><svg><use href="#i-ck"/></svg></i>Reliable</span>
+        <span><i><svg><use href="#i-ck"/></svg></i>Free estimates</span>
+        <span><i><svg><use href="#i-ck"/></svg></i>Family-owned</span>
+      </div>
+    </div>
+    <div class="hx-vis">
+      <div class="hx-img"><img src="https://charlottefelixcleaning.ca/premium-cleaning-service-final.jpg" alt="Charlotte Cleaning Service team ready for a home cleaning in Edmonton"></div>
+      <div class="hx-rate"><b>5/5</b><div class="stars">★★★★★</div><small>Client reviews</small></div>
+      <div class="hx-mil"><b>10%</b><span>Discount for military members &amp; veterans</span></div>
+    </div>
+  </div>
+</div></section>
+
+<div class="ar-strip"><div class="wrap">
+  <span>Proudly serving</span><b>Edmonton</b><i></i><b>St. Albert</b><i></i><b>Sherwood Park</b><i></i><b>Morinville</b><i></i><b>Sturgeon County</b>
+</div></div>
+
+<section class="sv" id="services" aria-labelledby="sv-h"><div class="wrap">
+  <div class="sv-hd">
+    <div><span class="tag rv"><svg><use href="#i-sp"/></svg>What we offer</span><h2 id="sv-h" class="rv d1">Cleaning for every <em>space</em> you care about</h2></div>
+    <div class="rv d2" style="display:flex;flex-direction:column;align-items:flex-end;gap:18px">
+      <div class="sv-ctl"><button id="svp" aria-label="Previous services"><svg><use href="#i-al"/></svg></button><button id="svn" aria-label="Next services"><svg><use href="#i-ar"/></svg></button></div>
+    </div>
+  </div>
+  <div class="sv-trk" id="svt">
+    <article class="sv-c"><span class="sv-n">01</span><div class="sv-ic"><svg><use href="#i-home"/></svg></div><h3>House Cleaning</h3><p>Complete home cleaning: kitchens, bathrooms, bedrooms, living areas. Spotless results every time.</p><a href="#estimate">Get an estimate<svg><use href="#i-ar"/></svg></a></article>
+    <article class="sv-c"><span class="sv-n">02</span><div class="sv-ic"><svg><use href="#i-off"/></svg></div><h3>Office Cleaning</h3><p>Professional workspace cleaning for offices and businesses. Keep your team in a healthy environment.</p><a href="#estimate">Get an estimate<svg><use href="#i-ar"/></svg></a></article>
+    <article class="sv-c"><span class="sv-n">03</span><div class="sv-ic"><svg><use href="#i-cl"/></svg></div><h3>Clinic Cleaning</h3><p>Healthcare-grade cleaning with a Health Care Aide background. Rigorous hygiene and safety standards.</p><a href="#estimate">Get an estimate<svg><use href="#i-ar"/></svg></a></article>
+    <article class="sv-c"><span class="sv-n">04</span><div class="sv-ic"><svg><use href="#i-sp"/></svg></div><h3>Deep Cleaning</h3><p>Intensive cleaning for kitchens, bathrooms, and windows. We reach every corner for a brand-new feel.</p><a href="#estimate">Get an estimate<svg><use href="#i-ar"/></svg></a></article>
+    <article class="sv-c"><span class="sv-n">05</span><div class="sv-ic"><svg><use href="#i-box"/></svg></div><h3>Move-in / Move-out</h3><p>Start fresh or leave spotless. Complete cleaning before or after your move.</p><a href="#estimate">Get an estimate<svg><use href="#i-ar"/></svg></a></article>
+    <article class="sv-c"><span class="sv-n">06</span><div class="sv-ic"><svg><use href="#i-cus"/></svg></div><h3>Custom Services</h3><p>Tailored cleaning plans to meet your unique needs. We adapt to you.</p><a href="#estimate">Get an estimate<svg><use href="#i-ar"/></svg></a></article>
+  </div>
+  <div class="sv-bar"><i id="svb"></i></div>
+</div></section>
+
+<section class="pr" id="pricing" aria-labelledby="pr-h"><div class="wrap" style="position:relative">
+  <div class="pr-hd">
+    <span class="tag rv"><svg><use href="#i-sp"/></svg>Pricing</span>
+    <h2 id="pr-h" class="rv d1">Professional cleaning, <em>starting from $175</em></h2>
+    <p class="rv d2">Clear starting prices by home size. Your estimate is confirmed before the appointment.</p>
+    <div class="pr-sw rv d2" role="tablist"><button class="on" data-p="r" role="tab">Regular cleaning</button><button data-p="d" role="tab">Deep cleaning</button></div>
+  </div>
+  <div class="pr-g">
+    <div class="pr-c rv"><span class="pr-sz">2 bedrooms / 2 bathrooms</span><h3>Cozy home</h3><span class="pr-st">Starting at</span><div class="pr-amt"><sup>$</sup><span data-r="175" data-d="225">175</span></div><a href="#estimate" class="btn">Request estimate</a></div>
+    <div class="pr-c mid rv d1"><span class="pr-pop">Family home</span><span class="pr-sz">3 bedrooms / 3 bathrooms</span><h3>Family home</h3><span class="pr-st">Starting at</span><div class="pr-amt"><sup>$</sup><span data-r="210" data-d="270">210</span></div><a href="#estimate" class="btn btn-gold">Request estimate</a></div>
+    <div class="pr-c rv d2"><span class="pr-sz">4 bedrooms / 4 bathrooms</span><h3>Large home</h3><span class="pr-st">Starting at</span><div class="pr-amt"><sup>$</sup><span data-r="280" data-d="360">280</span></div><a href="#estimate" class="btn">Request estimate</a></div>
+  </div>
+  <div class="pr-ls">
+    <div class="pr-box rv"><h4>Regular cleaning includes</h4><ul>
+      <li><i><svg><use href="#i-ck"/></svg></i>Dusting accessible surfaces</li>
+      <li><i><svg><use href="#i-ck"/></svg></i>Vacuuming carpets and rugs</li>
+      <li><i><svg><use href="#i-ck"/></svg></i>Sweeping and mopping floors</li>
+      <li><i><svg><use href="#i-ck"/></svg></i>Kitchen counters, sink and stovetop</li>
+      <li><i><svg><use href="#i-ck"/></svg></i>Bathroom cleaning and sanitizing</li>
+      <li><i><svg><use href="#i-ck"/></svg></i>Bedrooms and common areas</li>
+      <li><i><svg><use href="#i-ck"/></svg></i>Hallways, stairs, garbage and recycling</li>
+    </ul></div>
+    <div class="pr-box rv d1"><h4>Additional services</h4><ul>
+      <li><i><svg><use href="#i-ck"/></svg></i>Deep cleaning</li>
+      <li><i><svg><use href="#i-ck"/></svg></i>Move-in and move-out cleaning</li>
+      <li><i><svg><use href="#i-ck"/></svg></i>Inside refrigerator and oven</li>
+      <li><i><svg><use href="#i-ck"/></svg></i>Interior windows</li>
+      <li><i><svg><use href="#i-ck"/></svg></i>Carpet and sofa shampooing</li>
+      <li><i><svg><use href="#i-ck"/></svg></i>Office and commercial cleaning</li>
+      <li><i><svg><use href="#i-ck"/></svg></i>Post-construction cleaning and light organization</li>
+    </ul></div>
+  </div>
+  <div class="pr-off rv"><div style="display:flex;align-items:center"><b>10%</b><div><strong>Off your first booking</strong><p>Also for military members, veterans and seniors. One discount per service.</p></div></div><a href="#estimate" class="btn btn-gold">Claim discount<svg><use href="#i-ar"/></svg></a></div>
+  <p class="pr-note">Licensed &amp; insured · Supplies included · Free estimates. Prices shown are starting prices. The final price depends on the size and condition of the property, the number of rooms, the type of cleaning requested and any additional services.</p>
+</div></section>
+
+<section class="ab" id="about" aria-labelledby="ab-h"><div class="wrap ab-g">
+  <div class="ab-vis rv">
+    <div class="ab-big"><span class="tag" style="color:var(--gold2)">Experience</span><div class="num">10+</div><p>years of experience in healthcare support, housekeeping and professional cleaning.</p></div>
+    <div class="ab-pills">
+      <div class="ab-pill"><i><svg><use href="#i-fam"/></svg></i><div><b>Family-Owned</b><small>Personal care on every job</small></div></div>
+      <div class="ab-pill"><i><svg><use href="#i-med"/></svg></i><div><b>Military Family</b><small>10% military discount</small></div></div>
+      <div class="ab-pill"><i><svg><use href="#i-sh"/></svg></i><div><b>Licensed &amp; Insured</b><small>Trust, respect, integrity</small></div></div>
+      <div class="ab-pill"><i><svg><use href="#i-sp"/></svg></i><div><b>Detailed Cleaning</b><small>Professional results</small></div></div>
+    </div>
+  </div>
+  <div class="ab-txt">
+    <span class="tag rv"><svg><use href="#i-sp"/></svg>Who we are</span>
+    <h2 id="ab-h" class="rv d1">About <em>Charlotte &amp; Felix</em></h2>
+    <p class="lead rv d1">We are a family-owned cleaning company proudly serving Edmonton, St. Albert, Sherwood Park, Morinville, and surrounding areas.</p>
+    <p class="rv d2">As a military family, we understand the importance of trust, reliability, and attention to detail. We are proud to offer a 10% discount for military members, veterans, and military families.</p>
+    <p class="rv d2">Our team is fully committed to providing professional residential and commercial cleaning services with integrity and respect.</p>
+    <div class="ab-team rv d3">
+      <div class="ab-m"><h4>Charlotte</h4><p>Brings over 10 years of experience in healthcare support, housekeeping, and professional cleaning.</p></div>
+      <div class="ab-m"><h4>Felix</h4><p>Works alongside Charlotte as a professional team member, helping deliver high-quality cleaning and excellent customer care.</p></div>
+    </div>
+    <a href="#estimate" class="btn btn-dark rv d3">Get your free estimate<svg><use href="#i-ar"/></svg></a>
+  </div>
+</div></section>
+
+<section class="rvw" id="reviews" aria-labelledby="rvw-h"><div class="wrap rvw-g">
+  <div>
+    <span class="tag rv"><svg><use href="#i-sp"/></svg>Client reviews</span>
+    <h2 id="rvw-h" class="rv d1">What our <em>clients say</em></h2>
+    <div class="rvw-sc rv d2"><b>5/5</b><div><div class="stars">★★★★★</div><small>Average client rating</small></div></div>
+    <div class="rvw-nav rv d2"><button id="rp" aria-label="Previous review"><svg><use href="#i-al"/></svg></button><button id="rn" aria-label="Next review"><svg><use href="#i-ar"/></svg></button></div>
+  </div>
+  <div class="rvw-card rv d1">
+    <div class="rvw-q">“</div>
+    <div class="rvw-sl" id="rsl">
+      <div class="rvw-it on"><p>Charlotte did an amazing job! The kitchen was sparkling, the floors and stairs were spotless, and she cleaned even the little marks on the walls. The whole house felt so fresh afterwards.</p><div class="rvw-who"><span class="rvw-av">V</span><div><b>Viktoriia</b><small>★★★★★ · Sep 10, 2026</small></div></div></div>
+      <div class="rvw-it"><p>I am very happy for their service. They have done an excellent work on cleaning my move out from the apartment! She also did the cleaning on a very tight schedule at the end of the month!</p><div class="rvw-who"><span class="rvw-av">D</span><div><b>Darlene</b><small>★★★★★ · Oct 3, 2026</small></div></div></div>
+      <div class="rvw-it"><p>The team was professional, respectful, and did an excellent job cleaning our basement. We really appreciated the way they worked and their attention to detail. We will definitely contact them again.</p><div class="rvw-who"><span class="rvw-av">D</span><div><b>Dorine Beaumont</b><small>★★★★★ · Sep 1, 2026</small></div></div></div>
+      <div class="rvw-it"><p>I had a great experience with Charlotte Cleaning Service. The team was friendly, respectful, and worked very efficiently. My house looked beautiful when they finished.</p><div class="rvw-who"><span class="rvw-av">M</span><div><b>Mimi</b><small>★★★★★ · Aug 18, 2026</small></div></div></div>
+      <div class="rvw-it"><p>I also greatly appreciated the 10% Military Family Discount offered by Charlotte Cleaning Service. It was a thoughtful way of recognizing and supporting military families.</p><div class="rvw-who"><span class="rvw-av">V</span><div><b>Viktoriia</b><small>★★★★★ · Sep 11, 2026</small></div></div></div>
+    </div>
+    <div class="rvw-dots" id="rdots"></div>
+  </div>
+</div></section>
+
+<section class="ga" id="gallery" aria-labelledby="ga-h"><div class="wrap">
+  <div class="ga-hd">
+    <div><span class="tag rv"><svg><use href="#i-sp"/></svg>Our results</span><h2 id="ga-h" class="rv d1">Before <em>&amp;</em> after</h2></div>
+    <p class="rv d2">Sofas, carpets and upholstery brought back to life. See the difference a detailed clean makes.</p>
+  </div>
+  <div class="ga-g">
+    <div class="ga-c rv"><div class="im"><img src="https://charlottefelixcleaning.ca/sofa-deep-cleaning.jpg" alt="Sofa deep cleaning before and after in Edmonton" loading="lazy"></div><div class="cap"><h3>Sofa Deep Cleaning</h3><span>Before / after</span></div></div>
+    <div class="ga-c rv d1"><div class="im"><img src="https://charlottefelixcleaning.ca/carpet-upholstery-cleaning.jpg" alt="Carpet and upholstery cleaning before and after" loading="lazy"></div><div class="cap"><h3>Carpet &amp; Upholstery Cleaning</h3><span>Before / after</span></div></div>
+  </div>
+</div></section>
+
+<section class="cv" id="areas" aria-labelledby="cv-h"><div class="wrap"><div class="cv-box">
+  <div>
+    <span class="tag rv"><svg><use href="#i-pin"/></svg>Service area</span>
+    <h2 id="cv-h" class="rv d1">Where <em>we serve</em></h2>
+    <p class="rv d2">We currently provide our services in Edmonton, St. Albert, Sherwood Park, Morinville and Sturgeon County. Not sure if we cover your street? Just ask.</p>
+    <a href="#estimate" class="btn btn-gold rv d2">Check availability<svg><use href="#i-ar"/></svg></a>
+  </div>
+  <div class="cv-l">
+    <div class="cv-i rv"><i><svg><use href="#i-pin"/></svg></i><h3>Edmonton</h3><p>Homes, offices and clinics</p></div>
+    <div class="cv-i rv d1"><i><svg><use href="#i-pin"/></svg></i><h3>St. Albert</h3><p>Residential &amp; commercial</p></div>
+    <div class="cv-i rv d2"><i><svg><use href="#i-pin"/></svg></i><h3>Sherwood Park</h3><p>Residential &amp; commercial</p></div>
+    <div class="cv-i rv d3"><i><svg><use href="#i-pin"/></svg></i><h3>Sturgeon County</h3><p>Including Morinville</p></div>
+  </div>
+</div></div></section>
+
+<section class="qt" id="estimate" aria-labelledby="qt-h"><div class="wrap qt-g">
+  <div class="qt-txt">
+    <span class="tag rv"><svg><use href="#i-sp"/></svg>Free estimate</span>
+    <h2 id="qt-h" class="rv d1">Request your <em>free estimate</em></h2>
+    <p class="rv d2">Fill out the form and we will get back to you as soon as possible. Prefer to talk? Call or text for a quick quote.</p>
+    <div class="qt-ct rv d2">
+      <a href="tel:4185738067"><i><svg><use href="#i-ph"/></svg></i><span><small>Call or text · Available for quick quotes</small><b>418-573-8067</b></span></a>
+      <a href="mailto:c.k.cleaningservice1990@gmail.com"><i><svg><use href="#i-ml"/></svg></i><span><small>Email</small><b>c.k.cleaningservice1990@gmail.com</b></span></a>
+      <div><i><svg><use href="#i-pin"/></svg></i><span><small>Service area</small><b>Edmonton, AB · St. Albert · Sturgeon County</b></span></div>
+    </div>
+  </div>
+  <form class="qz rv d1" id="qz" onsubmit="return false">
+    <h3>Tell us what you need</h3>
+    <p>Takes less than a minute. No obligation.</p>
+    <div class="qz-nav"><span class="on" id="qn1"><i>1</i>Your service</span><span id="qn2"><i>2</i>Your details</span></div>
+    <div class="qz-pr"><i id="qpr"></i></div>
+    <div class="qz-st on" id="qs1">
+      <label class="l">Select a service</label>
+      <div class="qz-opts">
+        <label><input type="radio" name="service" value="House Cleaning" checked><span><svg><use href="#i-home"/></svg>House Cleaning</span></label>
+        <label><input type="radio" name="service" value="Office Cleaning"><span><svg><use href="#i-off"/></svg>Office Cleaning</span></label>
+        <label><input type="radio" name="service" value="Clinic Cleaning"><span><svg><use href="#i-cl"/></svg>Clinic Cleaning</span></label>
+        <label><input type="radio" name="service" value="Deep Cleaning"><span><svg><use href="#i-sp"/></svg>Deep Cleaning</span></label>
+        <label><input type="radio" name="service" value="Move-in / Move-out"><span><svg><use href="#i-box"/></svg>Move-in / Move-out</span></label>
+        <label><input type="radio" name="service" value="Custom Service"><span><svg><use href="#i-cus"/></svg>Custom Service</span></label>
+      </div>
+      <label class="l" for="msg">Tell us about your cleaning needs</label>
+      <textarea id="msg" name="message" placeholder="Number of bedrooms and bathrooms, preferred date, anything we should know..."></textarea>
+      <button type="button" class="btn btn-dark" id="qnext" style="width:100%;justify-content:center">Next<svg><use href="#i-ar"/></svg></button>
+    </div>
+    <div class="qz-st" id="qs2">
+      <div class="qz-f">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="tel" name="phone" placeholder="Phone Number" required>
+      </div>
+      <div class="qz-f" style="grid-template-columns:1fr"><input type="email" name="email" placeholder="Email Address"></div>
+      <div class="qz-btns"><button type="button" class="btn qz-back" id="qback"><svg><use href="#i-al"/></svg>Back</button><button type="submit" class="btn btn-gold" id="qsend">Send request<svg><use href="#i-ar"/></svg></button></div>
+    </div>
+    <div class="qz-st" id="qs3"><div class="qz-done"><i><svg><use href="#i-ck"/></svg></i><h3>Thank you!</h3><p style="color:var(--muted)">We will get back to you as soon as possible.</p></div></div>
+    <small class="n">Free estimates · Licensed &amp; insured</small>
+  </form>
+</div></section>
+</main>
+
+<footer class="ft"><div class="wrap">
+  <div class="ft-cta">
+    <h2>Ready for a home that feels <em>truly clean?</em></h2>
+    <div class="bt"><a href="#estimate" class="btn btn-gold">Free Estimate<svg><use href="#i-ar"/></svg></a><a href="tel:4185738067" class="btn btn-ghost"><svg><use href="#i-ph"/></svg>418-573-8067</a></div>
+  </div>
+  <div class="ft-g">
+    <div><a href="#" class="logo"><b>Charlotte</b><small>CLEANING SERVICE</small></a><p>Family-owned residential and commercial cleaning in Edmonton and surrounding areas. Professional · Reliable · Detailed.</p></div>
+    <div><h5>Services</h5><ul><li><a href="#services">House Cleaning</a></li><li><a href="#services">Office Cleaning</a></li><li><a href="#services">Clinic Cleaning</a></li><li><a href="#services">Deep Cleaning</a></li><li><a href="#services">Move-in / Move-out</a></li></ul></div>
+    <div><h5>Areas</h5><ul><li>Edmonton</li><li>St. Albert</li><li>Sherwood Park</li><li>Morinville</li><li>Sturgeon County</li></ul></div>
+    <div><h5>Contact</h5><ul class="ft-c"><li><svg><use href="#i-ph"/></svg><a href="tel:4185738067">418-573-8067</a></li><li><svg><use href="#i-ml"/></svg><a href="mailto:c.k.cleaningservice1990@gmail.com">c.k.cleaningservice1990@gmail.com</a></li><li><svg><use href="#i-sh"/></svg>Licensed &amp; insured · Free estimates</li></ul></div>
+  </div>
+  <div class="ft-b"><span>© 2026 Charlotte Cleaning Service</span><span>Professional · Reliable · Detailed</span></div>
+</div></footer>
+
+<div class="mbar"><a href="tel:4185738067" class="c"><svg><use href="#i-ph"/></svg>Call</a><a href="#estimate" class="e"><svg><use href="#i-cal"/></svg>Free Estimate</a></div>
+
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+  const nv=document.getElementById('nv');addEventListener('scroll',()=>nv.classList.toggle('stuck',scrollY>40),{passive:true});
+  const mn=document.getElementById('mnav');document.getElementById('burger').onclick=()=>mn.classList.add('open');
+  document.getElementById('mx').onclick=()=>mn.classList.remove('open');mn.querySelectorAll('a').forEach(a=>a.onclick=()=>mn.classList.remove('open'));
+  // services slider
+  const t=document.getElementById('svt'),b=document.getElementById('svb');
+  const step=()=>t.querySelector('.sv-c').offsetWidth+24;
+  document.getElementById('svn').onclick=()=>t.scrollBy({left:step(),behavior:'smooth'});
+  document.getElementById('svp').onclick=()=>t.scrollBy({left:-step(),behavior:'smooth'});
+  const upd=()=>{const m=t.scrollWidth-t.clientWidth;const w=t.clientWidth/t.scrollWidth*100;b.style.width=w+'%';b.style.marginLeft=(m?t.scrollLeft/m*(100-w):0)+'%'};
+  t.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();
+  // pricing
+  document.querySelectorAll('.pr-sw button').forEach(x=>x.onclick=()=>{document.querySelectorAll('.pr-sw button').forEach(y=>y.classList.toggle('on',y===x));document.querySelectorAll('.pr-amt span').forEach(s=>s.textContent=s.dataset[x.dataset.p])});
+  // reviews
+  const its=[...document.querySelectorAll('.rvw-it')],dots=document.getElementById('rdots');let ri=0,tm;
+  its.forEach((_,i)=>{const d=document.createElement('button');d.setAttribute('aria-label','Review '+(i+1));d.onclick=()=>go(i);dots.appendChild(d)});
+  function go(i){ri=(i+its.length)%its.length;its.forEach((x,j)=>x.classList.toggle('on',j===ri));[...dots.children].forEach((x,j)=>x.classList.toggle('on',j===ri));clearInterval(tm);tm=setInterval(()=>go(ri+1),7000)}
+  document.getElementById('rn').onclick=()=>go(ri+1);document.getElementById('rp').onclick=()=>go(ri-1);go(0);
+  // quote steps
+  const s=n=>{[1,2,3].forEach(k=>document.getElementById('qs'+k).classList.toggle('on',k===n));document.getElementById('qn2').classList.toggle('on',n>1);document.getElementById('qpr').style.width=(n===1?50:100)+'%'};
+  document.getElementById('qnext').onclick=()=>s(2);document.getElementById('qback').onclick=()=>s(1);
+  document.getElementById('qz').addEventListener('submit',e=>{const f=e.target.elements;if(f.name.value&&f.phone.value)s(3)});
+})();
+</script>
+</body>
+</html>
