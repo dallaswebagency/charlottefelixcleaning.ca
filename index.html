@@ -59,10 +59,12 @@ h2 em,h1 em{font-style:italic;font-weight:400;color:var(--gold)}
 .nv-ph b{display:block;color:var(--ink);font-size:1rem}
 .nv-ci{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--cream);color:var(--goldd)}
 .nv-ci svg{width:18px;height:18px}
+.nv-mc{display:none;width:44px;height:44px;border-radius:50%;background:var(--navy);color:var(--gold2);place-items:center}.nv-mc svg{width:18px;height:18px}
 .burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
 .burger span{display:block;width:24px;height:2px;background:var(--ink);margin:5px auto;transition:.3s}
 .mnav{position:fixed;inset:0;background:var(--deep);z-index:60;display:flex;flex-direction:column;padding:28px 8%;transform:translateX(100%);transition:.4s}
 .mnav.open{transform:none}
+body.mo .mbar{display:none}
 .mnav-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:40px}
 .mnav-h .logo small{color:#fff}
 .mnav-x{background:none;border:0;color:#fff;font-size:2rem;cursor:pointer}
@@ -248,7 +250,8 @@ h2 em,h1 em{font-style:italic;font-weight:400;color:var(--gold)}
 .qt-ct i{flex:none;width:46px;height:46px;border-radius:14px;background:var(--navy);color:var(--gold2);display:grid;place-items:center}
 .qt-ct i svg{width:20px;height:20px}
 .qt-ct small{display:block;color:var(--muted);font-size:.8rem}
-.qt-ct b{font-size:1.02rem;word-break:break-all}
+.qt-ct b{font-size:1.02rem;overflow-wrap:anywhere}
+.qt-ct span{min-width:0}
 .qz{background:#fff;border-radius:28px;padding:40px;box-shadow:var(--sh);border:1px solid var(--line)}
 .qz h3{font-size:1.5rem;margin-bottom:6px}
 .qz>p{color:var(--muted);font-size:.92rem;margin-bottom:24px}
@@ -304,9 +307,15 @@ h2 em,h1 em{font-style:italic;font-weight:400;color:var(--gold)}
 @media(max-width:1080px){
   .nv-l,.nv-ph{display:none}.burger{display:block}
   .hx-card{grid-template-columns:1fr}
-  .hx-card{min-height:0;max-height:none}
+  .hx-card{min-height:0;max-height:none;grid-template-columns:minmax(0,1fr)}
+  .hx-img img{position:absolute;inset:0}
   .hx-txt{padding:56px 4vw 36px}
-  .hx-img{min-height:400px}
+  .hx-img{min-height:0;height:auto;aspect-ratio:16/10}
+  .tb .wrap span:nth-child(2){display:none}
+  .ar-strip .wrap{gap:8px}
+  .ar-strip .wrap>span{width:100%;text-align:center;margin-bottom:4px}
+  .ar-strip i{display:none}
+  .ar-strip b{background:#fff;border:1px solid var(--line);border-radius:99px;padding:7px 14px;font-size:.92rem}
   .hx-img:after{background:linear-gradient(180deg,var(--navy) 0%,rgba(14,26,46,0) 30%,rgba(14,26,46,0) 60%,rgba(8,17,31,.5))}
   .hx-mil{left:4vw;bottom:24px}
   .hx-rate{right:4vw;top:24px}
@@ -315,10 +324,34 @@ h2 em,h1 em{font-style:italic;font-weight:400;color:var(--gold)}
   .ft-g{grid-template-columns:1fr 1fr}
 }
 @media(max-width:720px){
-  .tb .wrap span:not(:first-child){display:none}
+  .tb{display:none}
+  .nv-mc{display:grid}
+  .nv-in{padding:12px 0}
+  .logo b{font-size:1.5rem}
+  .sv,.pr,.ab,.rvw,.ga,.qt{padding-top:70px;padding-bottom:70px}
+  .cv{padding:20px 0 70px}
+  .ar-strip{padding:26px 0 0}
+  .ar-strip .wrap{gap:8px}
+  .ar-strip .wrap>span{width:100%;text-align:center;margin-bottom:4px}
+  .ar-strip i{display:none}
+  .ar-strip b{background:#fff;border:1px solid var(--line);border-radius:99px;padding:7px 14px;font-size:.92rem}
+  .hx h1{font-size:2.15rem}
+  .hx-p{font-size:1rem}
+  .hx-chk{gap:10px 16px;font-size:.84rem}
+  .ab-pills{grid-template-columns:1fr}
+  .ab-big{padding:36px 28px}
+  .ab-big .num{font-size:5.2rem}
+  .qt-ct a,.qt-ct div{padding:14px 16px}
+  .qt-ct b{font-size:.95rem}
+  .qt-ct b.em{font-size:.8rem}
+  .hx-img{aspect-ratio:4/3}
+  .pr-amt{font-size:3rem}
+  .rvw-sc{width:100%}
+  .ft-cta .bt{width:100%}.ft-cta .bt .btn{flex:1;justify-content:center}
+  body{padding-bottom:84px}
   .nv-r .btn{display:none}
   .hx-txt{padding:44px 5vw 28px}
-  .hx-img{min-height:320px}
+  .hx-img{min-height:0}
   .hx-mil{left:5vw;bottom:18px;padding:12px 16px}
   .hx-rate{right:5vw;top:16px}
   .hx-btns{flex-direction:column}.hx-btns .btn{width:100%;justify-content:center}
@@ -326,7 +359,11 @@ h2 em,h1 em{font-style:italic;font-weight:400;color:var(--gold)}
   .sv{padding:70px 0 60px}
   .sv-hd,.ga-hd{flex-direction:column;align-items:flex-start}
   .sv-trk{grid-auto-columns:84%}
-  .pr-g,.pr-ls,.ga-g,.cv-l,.ab-team{grid-template-columns:1fr}
+  .pr-g,.pr-ls,.ga-g,.ab-team{grid-template-columns:1fr}
+  .cv-l{grid-template-columns:1fr 1fr;gap:10px}
+  .cv-i{padding:16px}
+  .cv-i h3{font-size:1.05rem}
+  .cv-i p{font-size:.78rem}
   .pr-c.mid{transform:none}
   .pr-off{flex-direction:column;text-align:center}
   .cv-box{padding:36px 24px}
@@ -337,12 +374,24 @@ h2 em,h1 em{font-style:italic;font-weight:400;color:var(--gold)}
   .qz-f{grid-template-columns:1fr}
   .ft-cta{flex-direction:column;align-items:flex-start}
   .ft-g{grid-template-columns:1fr}
-  .ft-b{flex-direction:column;gap:6px;padding-bottom:90px}
+  .ft-b{flex-direction:column;gap:6px}
   .mbar{display:grid;grid-template-columns:1fr 1.3fr;gap:10px;position:fixed;left:12px;right:12px;bottom:12px;z-index:40;background:rgba(8,17,31,.94);backdrop-filter:blur(10px);padding:10px;border-radius:20px;box-shadow:0 20px 40px -10px rgba(0,0,0,.5)}
   .mbar a{display:flex;align-items:center;justify-content:center;gap:8px;padding:14px;border-radius:14px;font-weight:700;font-size:.92rem}
   .mbar a svg{width:17px;height:17px}
   .mbar .c{background:rgba(255,255,255,.1);color:#fff}
   .mbar .e{background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--deep)}
+}
+@media(max-width:380px){
+  .hx h1{font-size:1.9rem}
+  .qz-opts span{font-size:.78rem;padding:14px 6px}
+  .pr-off b{font-size:1.8rem}
+  .mbar a{font-size:.85rem;padding:13px 8px}
+}
+@media(min-width:721px) and (max-width:1080px){
+  .pr-g{grid-template-columns:1fr 1fr 1fr;gap:14px}
+  .pr-c{padding:28px 18px}
+  .pr-amt{font-size:2.8rem}
+  .cv-l{grid-template-columns:1fr 1fr}
 }
 </style>
 </head>
@@ -380,6 +429,7 @@ h2 em,h1 em{font-style:italic;font-weight:400;color:var(--gold)}
   <div class="nv-r">
     <a href="tel:4185738067" class="nv-ph"><span class="nv-ci"><svg><use href="#i-ph"/></svg></span><span>Call or text<b>418-573-8067</b></span></a>
     <a href="#estimate" class="btn btn-gold">Free Estimate<svg><use href="#i-ar"/></svg></a>
+    <a href="tel:4185738067" class="nv-mc" aria-label="Call 418-573-8067"><svg><use href="#i-ph"/></svg></a>
     <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
   </div>
 </div></header>
@@ -551,7 +601,7 @@ h2 em,h1 em{font-style:italic;font-weight:400;color:var(--gold)}
     <p class="rv d2">Fill out the form and we will get back to you as soon as possible. Prefer to talk? Call or text for a quick quote.</p>
     <div class="qt-ct rv d2">
       <a href="tel:4185738067"><i><svg><use href="#i-ph"/></svg></i><span><small>Call or text · Available for quick quotes</small><b>418-573-8067</b></span></a>
-      <a href="mailto:c.k.cleaningservice1990@gmail.com"><i><svg><use href="#i-ml"/></svg></i><span><small>Email</small><b>c.k.cleaningservice1990@gmail.com</b></span></a>
+      <a href="mailto:c.k.cleaningservice1990@gmail.com"><i><svg><use href="#i-ml"/></svg></i><span><small>Email</small><b class="em">c.k.cleaningservice1990@gmail.com</b></span></a>
       <div><i><svg><use href="#i-pin"/></svg></i><span><small>Service area</small><b>Edmonton, AB · St. Albert · Sturgeon County</b></span></div>
     </div>
   </div>
@@ -610,8 +660,8 @@ document.documentElement.classList.add('js');
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
   document.querySelectorAll('.rv').forEach(el=>io.observe(el));
   const nv=document.getElementById('nv');addEventListener('scroll',()=>nv.classList.toggle('stuck',scrollY>40),{passive:true});
-  const mn=document.getElementById('mnav');document.getElementById('burger').onclick=()=>mn.classList.add('open');
-  document.getElementById('mx').onclick=()=>mn.classList.remove('open');mn.querySelectorAll('a').forEach(a=>a.onclick=()=>mn.classList.remove('open'));
+  const mn=document.getElementById('mnav');document.getElementById('burger').onclick=()=>{mn.classList.add('open');document.body.classList.add('mo')};
+  const cl=()=>{mn.classList.remove('open');document.body.classList.remove('mo')};document.getElementById('mx').onclick=cl;mn.querySelectorAll('a').forEach(a=>a.onclick=cl);
   // services slider
   const t=document.getElementById('svt'),b=document.getElementById('svb');
   const step=()=>t.querySelector('.sv-c').offsetWidth+24;
